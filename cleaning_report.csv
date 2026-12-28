@@ -1,0 +1,5 @@
+Dataset,Original_Rows,Cleaned_Rows,Duplicates_Removed,Original_Missing_Values,Remaining_Missing_Values
+patients,1462,1462,0,4811,4811
+conditions,7040,7040,0,3081,3081
+medications,6048,6048,0,7598,7598
+observations,79674,77502,2172,3834,3834

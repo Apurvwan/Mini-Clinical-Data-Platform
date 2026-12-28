@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Duplicate_Rows,Missing_Values,Missing_Required_Columns,Column_Check
+patients,1462,17,0,4811,None,PASS
+conditions,7040,6,0,3081,None,PASS
+medications,6048,8,0,7598,None,PASS
+observations,79674,7,2172,3834,None,PASS

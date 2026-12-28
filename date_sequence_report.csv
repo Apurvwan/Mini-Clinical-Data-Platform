@@ -1,0 +1,4 @@
+Check,Problem_Count
+Patient deathdate before birthdate,0
+conditions: STOP before START,0
+medications: STOP before START,0

@@ -1,0 +1,8 @@
+Column,Invalid_Dates,Missing_Dates,Dataset
+birthdate,0,0,patients
+deathdate,0,1005,patients
+START,0,0,conditions
+STOP,0,3081,conditions
+START,0,0,medications
+STOP,0,2686,medications
+DATE,0,0,observations
